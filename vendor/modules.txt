@@ -153,7 +153,7 @@ github.com/pkg/errors
 ## explicit; go 1.13
 github.com/sclevine/spec
 github.com/sclevine/spec/report
-# github.com/sirupsen/logrus v1.9.0
+# github.com/sirupsen/logrus v1.9.1
 ## explicit; go 1.13
 github.com/sirupsen/logrus
 # github.com/teris-io/shortid v0.0.0-20220617161101-71ec9f2aa569
